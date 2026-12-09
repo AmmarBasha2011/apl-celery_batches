@@ -1,20 +1,20 @@
 {
-  "name": "celery_batches",
-  "package": "celery-batches",
-  "version": "1.0.0",
-  "title": "مكتبة celery_batches — مكتبة celery_batches للغة APL للغة APL",
-  "description": "مكتبة celery_batches للغة APL. كلمات عربية للغة APL تلف حزمة celery_batches.",
-  "entry": "celery_batches_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "celery-batches"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "celery_batches"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-celery_batches"
+ "name": "celery_batches",
+ "package": "celery-batches",
+ "version": "1.0.0",
+ "title": "مكتبة celery_batches للغة APL",
+ "description": "مكتبة celery_batches للغة APL. كلمات عربية للغة APL تلف حزمة celery_batches.",
+ "entry": "celery_batches_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "celery-batches"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "celery_batches"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-celery_batches"
 }
